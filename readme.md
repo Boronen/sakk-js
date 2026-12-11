@@ -72,7 +72,8 @@ A szerveroldali PHP-k, amik úgy tesznek, mintha egy backend lennének.
 - **auth.php** – bejelentkezés, regisztráció, jelszókezelés  
 - **profile.php** – profiladatok összegyűjtése JSON-ból  
 - **give_badge.php** – badge kiosztása (admin vagy titkos puzzle)  
-- **matchmaking.php** – két játékost összehoz  
+- **join_matchmaking.php** – belépés a játékoskeresésbe
+- **poll_matchmaking.php** – a játékoskeresés állapotának lekérdezése  
 - **game_state.php** – meccs állapotának mentése/betöltése  
 - **upload_pfp.php** – profilkép feltöltése  
 - **upload_header.php** – fejléc háttér feltöltése  
